@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,status
+SAMPLE-9301,2026-01-01T08:00:00Z,voltage,42,open
