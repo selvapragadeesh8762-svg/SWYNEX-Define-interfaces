@@ -1,5 +1,4 @@
 # SWYNEX-Define-interfaces
-# SWYNEX – Define Interfaces
 
 ## Virtual Sensor Interface Validator
 
