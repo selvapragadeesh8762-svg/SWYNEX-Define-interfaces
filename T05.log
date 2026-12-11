@@ -1,0 +1,4 @@
+$ python3 sensor_interface.py syn_t05_missing_value.csv --prefix t05_
+input=syn_t05_missing_value.csv records=2 accepted=1 rejected=1
+  row 1 (SAMPLE-9001): [E_MISSING_VALUE] field 'value' is blank
+[exit code 1]
