@@ -1,0 +1,3 @@
+row,sample_id,error_code,reason
+1,SAMPLE-9101,E_OUT_OF_RANGE,value 150 outside 0..100 V for voltage
+2,SAMPLE-9102,E_OUT_OF_RANGE,value -80 outside -40..125 degC for temperature
