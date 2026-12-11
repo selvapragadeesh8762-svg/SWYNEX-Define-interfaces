@@ -1,0 +1,2 @@
+row,sample_id,error_code,reason
+1,SAMPLE-9001,E_MISSING_VALUE,field 'value' is blank
