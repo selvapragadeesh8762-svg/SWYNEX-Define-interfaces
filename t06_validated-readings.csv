@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status,unit,over_threshold
+SAMPLE-9205,2026-01-01T12:00:00Z,voltage,10,60,open,V,false
