@@ -1,0 +1,7 @@
+sample_id,timestamp,sensor,value,threshold,status
+SAMPLE-9201,2026-01-01T08:00:00Z,pressure,10,60,open
+SAMPLE-9202,2026-01-01T09:00:00Z,voltage,10,60,done
+SAMPLE-9203,01/01/2026 10:00,voltage,10,60,open
+SAMPLE-9204,2026-01-01T11:00:00Z,voltage,abc,60,open
+SAMPLE-9205,2026-01-01T12:00:00Z,voltage,10,60,open
+SAMPLE-9205,2026-01-01T13:00:00Z,voltage,11,60,open
