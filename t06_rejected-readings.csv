@@ -1,0 +1,6 @@
+row,sample_id,error_code,reason
+1,SAMPLE-9201,E_UNKNOWN_SENSOR,"sensor 'pressure' not in ['current', 'temperature', 'voltage']"
+2,SAMPLE-9202,E_BAD_STATUS,"status 'done' not in ['closed', 'open', 'pending']"
+3,SAMPLE-9203,E_BAD_TIMESTAMP,timestamp '01/01/2026 10:00' is not ISO 8601 UTC (YYYY-MM-DDThh:mm:ssZ)
+4,SAMPLE-9204,E_BAD_NUMBER,value 'abc' is not a finite number
+6,SAMPLE-9205,E_DUPLICATE_ID,sample_id 'SAMPLE-9205' already seen
