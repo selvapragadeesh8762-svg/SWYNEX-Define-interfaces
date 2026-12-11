@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (practice-data.csv, 24 records)",Exit 0; all 24 records accepted; 0 rejected,Exit 0; accepted=24; rejected=0; codes=none,PASS,T01.log
+T02,"Missing or empty input (header only, 0 records)",Exit 2; file-level error E_EMPTY_INPUT; no output invented,Exit 2; accepted=0; rejected=0; codes=['E_EMPTY_INPUT'],PASS,T02.log
+T03,Constraint violation (value outside documented range),"Exit 1; 1 accepted, 2 rejected (voltage 150 V, temperature -80 degC) with E_OUT_OF_RANGE",Exit 1; accepted=1; rejected=2; codes=['E_OUT_OF_RANGE'],PASS,T03.log
+T04,Missing input (zero-byte file),Exit 2; E_EMPTY_INPUT,Exit 2; accepted=0; rejected=0; codes=['E_EMPTY_INPUT'],PASS,T04.log
+T05,Missing value (blank cell is not silently filled),Exit 1; blank 'value' rejected with E_MISSING_VALUE; other record accepted,Exit 1; accepted=1; rejected=1; codes=['E_MISSING_VALUE'],PASS,T05.log
+T06,Bad sensor / status / timestamp / number / duplicate id,"Exit 1; 1 accepted, 5 rejected, one each of the five error codes","Exit 1; accepted=1; rejected=5; codes=['E_BAD_NUMBER', 'E_BAD_STATUS', 'E_BAD_TIMESTAMP', 'E_DUPLICATE_ID', 'E_UNKNOWN_SENSOR']",PASS,T06.log
+T07,Required column absent (no 'threshold'),Exit 2; E_MISSING_COLUMN naming 'threshold',Exit 2; accepted=0; rejected=0; codes=['E_MISSING_COLUMN'],PASS,T07.log
+T08,"Normal input, JSON form (mock-input.json, 24 records)",Exit 0; 24 accepted; output identical to T01 (CSV and JSON equivalent),Exit 0; accepted=24; rejected=0; codes=none; output identical to T01 = True,PASS,T08.log
