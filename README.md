@@ -1,5 +1,5 @@
-# SWYNEX-Define-interfaces
 
+Task 01 – Define Interfaces (Virtual Sensor Monitor)
 ## Virtual Sensor Interface Validator
 
 **Task 01 – Define Interfaces**  
